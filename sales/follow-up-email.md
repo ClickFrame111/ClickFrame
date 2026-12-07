@@ -28,7 +28,7 @@ home address.
 >
 > Want me to send a 30-second video of how it works?
 >
-> [First name] from Clickframe
+> Levi from Clickframe
 > [Phone]
 > [Website]
 >
@@ -48,7 +48,7 @@ home address.
 >
 > If it's not a fit, no worries. Just let me know and I'll stop bugging you.
 >
-> [First name] from Clickframe
+> Levi from Clickframe
 > [Phone]
 >
 > [Mailing address]

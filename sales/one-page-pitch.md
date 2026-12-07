@@ -51,5 +51,5 @@ The phone app (Quo) is about $15 to $19 a month per user, paid directly by you. 
 
 ## Let's talk
 
-**[First name] from Clickframe**
+**Levi from Clickframe**
 [Phone] · [Email] · [Website]

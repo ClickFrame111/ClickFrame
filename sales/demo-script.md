@@ -30,7 +30,7 @@ The goal: a contractor watches this on their phone and instantly gets it.
 | 4 to 10 s | Call ringing, nobody answers. Hang up. | "You're on a roof, in an attic, driving. Nobody answers." |
 | 10 to 16 s | Messages app. The text arrives. Hold on it so it's readable. | "A few seconds later, they get this text. From your number." |
 | 16 to 23 s | Type and send a reply: "Yes my AC stopped blowing cold" | "Most people text back and wait for you, instead of calling the next company." |
-| 23 to 30 s | Simple end screen (Notes app, big text): **Clickframe. Never lose a missed call. [Phone]** | "Set up on your own number. One time, $300. I'm [First name] from Clickframe." |
+| 23 to 30 s | Simple end screen (Notes app, big text): **Clickframe. Never lose a missed call. [Phone]** | "Set up on your own number. One time, $300. I'm Levi from Clickframe." |
 
 Voiceover total: about 70 words, fits in 30 seconds.
 

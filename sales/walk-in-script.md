@@ -10,7 +10,7 @@ when they come back.
 
 ## At the front desk (about 15 seconds)
 
-> Hi, I'm [First name] with Clickframe. Is the owner around? I only need two minutes.
+> Hi, I'm Levi with Clickframe. Is the owner around? I only need two minutes.
 
 **If the owner isn't there:**
 

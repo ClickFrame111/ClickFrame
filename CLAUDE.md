@@ -6,8 +6,8 @@ Claude reads this file at the start of every session. Keep it up to date.
 
 - Business name: **Clickframe**
 - My mailing address for emails: **[Mailing address]** (P.O. box or virtual mailbox is fine)
-- My first name: **[First name]** (fill this in once; every template uses it)
-- Sign every email and message as: **"[First name] from Clickframe"**
+- My first name: **Levi** (used in every template)
+- Sign every email and message as: **"Levi from Clickframe"**
 - First name only. **Never use my last name** anywhere (files, emails, website, texts).
 - One-person service business. Beginner, so explain things in plain, simple language
   and ask me questions one at a time.
@@ -100,7 +100,7 @@ Bad: "Unlock your business's full potential with our cutting-edge AI solution!"
 
 ## Rules (always follow)
 
-1. **Sign as "[First name] from Clickframe".** First name only, never my last name.
+1. **Sign as "Levi from Clickframe".** First name only, never my last name.
 2. **Draft only. Never send.** Never send emails, texts or calendar invites, or post anything,
    without my explicit approval for that specific message. Gmail = create drafts only.
 3. **SMS text rules:** no emoji and no long dashes (no em dash or en dash) in any SMS text.
