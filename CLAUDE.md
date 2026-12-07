@@ -5,8 +5,10 @@ Claude reads this file at the start of every session. Keep it up to date.
 ## Who I am
 
 - Business name: **Clickframe**
-- I go by "Clickframe". Never put my personal name in any file, email, page or message.
-  Sign emails as: "Clickframe"
+- My mailing address for emails: **[Mailing address]** (P.O. box or virtual mailbox is fine)
+- My first name: **[First name]** (fill this in once; every template uses it)
+- Sign every email and message as: **"[First name] from Clickframe"**
+- First name only. **Never use my last name** anywhere (files, emails, website, texts).
 - One-person service business. Beginner, so explain things in plain, simple language
   and ask me questions one at a time.
 
@@ -39,9 +41,15 @@ Founding-client spots used: 0 of 2 (update this when one is used).
 
 ## Sales method: the "call test"
 
-1. Call businesses **10 am to 2 pm on weekdays**.
-2. Log in `tracking/call-test.csv` who doesn't answer, and whether they call back and how fast.
-3. Use that real result as the pitch ("I called you Tuesday at 11:40 and nobody picked up or called back").
+1. Call businesses on **weekdays between 8 am and 4 pm** (contractors are out on jobs, so
+   this is when calls get missed). Dial by hand, one at a time. No robo-dialers.
+2. If nobody answers, leave the short honest voicemail from `sales/phone-script.md`.
+   Never pretend to be a customer.
+3. Log every call in `tracking/call-test.csv`: answered or not, and whether they called
+   back and how fast. Wait until the end of the next business day before marking
+   "Missed, no callback".
+4. Use that real result as the pitch ("I called you Tuesday at 11:40, it went to
+   voicemail, and nobody called back").
 
 ## Goals (90 days)
 
@@ -61,9 +69,18 @@ Founding-client spots used: 0 of 2 (update this when one is used).
 | Saturday | not really |
 | Sunday | not really |
 
-Call tests must happen 10 am to 2 pm on weekdays. My best windows for that are
-**Wednesday 10 to 11 am** and any Tuesday, Thursday or Friday slot that falls before 2 pm.
-Monday evenings are for admin: logging results, reviewing drafts, client setup.
+### My weekly call-test plan (calls only count 8 am to 4 pm on weekdays)
+
+| When | What | Call tests |
+|---|---|---|
+| Monday after 5:30 pm | Admin: find new businesses (/prospect), log callbacks, review email drafts | 0 |
+| Tuesday, 1 block | Call tests | about 10 |
+| Wednesday 8 to 11 am | Main calling block (about 2 hours calling, 1 hour logging and follow-up calls) | about 25 |
+| Thursday, 1 block | Call tests + follow-up calls to last week's "missed" list | about 10 |
+| Friday, 1 block | Follow-up calls and emails, walk-ins if nearby | about 5 |
+
+**Realistic target: 40 to 50 call tests a week** (about 12 per hour including dialing,
+leaving a voicemail and logging). Plan on 40. Holiday weeks (Dec 21 to Jan 1): plan on 20.
 When planning my week, fit tasks into these hours and keep them small.
 
 ## My tone
@@ -83,17 +100,20 @@ Bad: "Unlock your business's full potential with our cutting-edge AI solution!"
 
 ## Rules (always follow)
 
-1. **Draft only. Never send.** Never send emails, texts or calendar invites, or post anything,
+1. **Sign as "[First name] from Clickframe".** First name only, never my last name.
+2. **Draft only. Never send.** Never send emails, texts or calendar invites, or post anything,
    without my explicit approval for that specific message. Gmail = create drafts only.
-2. **SMS text rules:** no emoji and no long dashes (no em dash or en dash) in any SMS text.
+3. **SMS text rules:** no emoji and no long dashes (no em dash or en dash) in any SMS text.
    Use commas, periods or the word "to" instead.
-3. **Every automated customer text ends with "Reply STOP to opt out"** (exact wording).
-4. **Don't recommend cold-texting prospects.** Call or email first. Texting is only for
+4. **Every automated customer text ends with "Reply STOP to opt out"** (exact wording).
+5. **Don't recommend cold-texting prospects.** Call or email first. Texting is only for
    people who have contacted the business or agreed to texts.
-5. Check current prices and features online before writing them into anything,
+6. **Cold emails follow CAN-SPAM:** include my mailing address and an easy opt-out line
+   ("reply no thanks and I won't email again"). Honor opt-outs right away (Status: Do not contact).
+7. Check current prices and features online before writing them into anything,
    and tell me if something changed.
-6. Plain, simple language. Ask one question at a time.
-7. Don't build the n8n + Twilio + Google Sheets version yet (see NEXT-STEPS.md).
+8. Plain, simple language. Ask one question at a time.
+9. Don't build the n8n + Twilio + Google Sheets version yet (see NEXT-STEPS.md).
 
 ## Tool facts (checked 2026-12-07, re-check before quoting to a client)
 
